@@ -1,0 +1,27 @@
+{{- if and (or .IsSection .IsPage) (not .IsHome) }}
+{{- $current := .RelPermalink -}}
+{{- $items := slice
+  (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第7話（クリムゾン・ドラゴン戦）までの攻略チャート")
+  (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・ホワイトカードの入手先一覧")
+  (dict "path" "/docs/ノイズチェンジ" "desc" "全ノイズの性能・マージノイズ・ファイナライズ解説")
+  (dict "path" "/docs/ノイズ改造ギア" "desc" "ノイズドカード・レゾンカード・ホワイトカード一覧")
+  (dict "path" "/docs/ウイルス" "desc" "全ウイルスの出現エリア・入手カード一覧")
+  (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・V3/R/SP攻略データ")
+-}}
+<nav class="related-nav" aria-label="あわせて読みたい">
+  <h2 class="related-nav__heading">あわせて読みたい攻略ページ</h2>
+  <div class="related-nav__grid">
+    {{- range $items }}
+      {{- $desc := .desc -}}
+      {{- with $.Site.GetPage .path }}
+        {{- if ne .RelPermalink $current }}
+        <a class="related-nav__card" href="{{ .RelPermalink }}">
+          <span class="related-nav__title">{{ .Title }}</span>
+          <span class="related-nav__desc">{{ $desc }}</span>
+        </a>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  </div>
+</nav>
+{{- end }}
