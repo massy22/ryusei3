@@ -12,8 +12,8 @@ weight: 190
 
 > [!NOTE]
 > **パーフェクトコレクション版をお使いの方へ**  
-> パーフェクトコレクションでは、サテライトサーバーのアクセスコードをゲーム内から直接入力・利用できる仕組みが設けられています。  
-> 詳しくは [パーフェクトコレクションまとめサイト](https://chipcom.org/ryusei-perfect-collection/game-specs/) をご覧ください。
+> パーフェクトコレクションでは、書籍連動要素だったシークレットサテライトサーバーがゲーム内機能として再現されており、「ブラザー ＞ SSサーバー」から任意の強化レベルを指定して利用できます。  
+> 詳しくは [パーフェクトコレクション公式TIPS](https://chipcom.org/ryusei-perfect-collection/tips/)・[収録内容・ゲーム仕様](https://chipcom.org/ryusei-perfect-collection/game-specs/) をご覧ください。
 
 <span style="color:red;">※このページは、カプコン刊「シークレットサテライトサーバー」(￥600+税)のページです。</span><br />
 <span style="color:red;">詳細は本を参照してください。</span>

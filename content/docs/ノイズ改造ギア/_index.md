@@ -9,7 +9,13 @@ draft: false
 weight: 180
 ---
 # ノイズ改造ギア
-ノイズ改造ギアの一覧です。
+
+『流星のロックマン3』のノイズ改造ギア（ノイズドカード・レゾンカード・ホワイトカード）一覧です。
+
+> [!NOTE]
+> **パーフェクトコレクション版をお使いの方へ**  
+> パーフェクトコレクションでは、当時の物理カードが「**アペンドカード**」としてデジタル収録されています。  
+> ノイズドカードは「ロックマン ＞ ノイズドカード」、レゾンカード・ホワイトカードは「ブラザー ＞ PROFILE」から直接選択できます。詳しくは [パーフェクトコレクション公式TIPS](https://chipcom.org/ryusei-perfect-collection/tips/) をご覧ください。
 
 ## ノイズドカード
 一度に、５枚まで設定可能。違うマークのカードを入力すると、HPバグが発生する。<br />
@@ -23,34 +29,34 @@ weight: 180
 |数字\絵柄|<span style="color:red;">ハート</span>|<span style="color:blue;">ダイヤ</span>|<span style="color:purple;">スペード</span>|<span style="color:green;">クラブ</span>|
 |---|-------------------------------------|--------------------------------------|-----------------------------------------|---------------------------------------|
 |2| ブレイク+10                             | バブルボディ                               | エレキ+10                                  | ウッド+10                                |
-|| BGCOLOR(#EEEEEE):CSマシーンフレイム         | BGCOLOR(#EEEEEE):Sアイスステージ            | BGCOLOR(#EEEEEE):HP+150                 | BGCOLOR(#EEEEEE):エアシューズ               |
+|| CSマシーンフレイム         | Sアイスステージ            | HP+150                 | エアシューズ               |
 |3| スーパーアーマー                            | アクア+10                               | HP+300                                  |                                       |
-|| BGCOLOR(#EEEEEE):Sアタック+10           | BGCOLOR(#EEEEEE):CSIスピニング            | BGCOLOR(#EEEEEE):HP+150                 | BGCOLOR(#EEEEEE):HP+250               |
+|| Sアタック+10           | CSIスピニング            | HP+150                 | HP+250               |
 |4| HP+250                              | Sホイッスル                               | Sパニッククラウド                               | HP+400                                |
-|| BGCOLOR(#EEEEEE):                   | BGCOLOR(#EEEEEE):ブレイク+10             | BGCOLOR(#EEEEEE):CSフラッシュスピア             | BGCOLOR(#EEEEEE):ウッド+10               |
+||                    | ブレイク+10             | CSフラッシュスピア             | ウッド+10               |
 |5| ファイア+10                             | CSギザホイール                             | CS+対インビジ                                | ソード+10                                |
-|| BGCOLOR(#EEEEEE):ブレイク+20            | BGCOLOR(#EEEEEE):HP+250              | BGCOLOR(#EEEEEE):                       | BGCOLOR(#EEEEEE):ウッドGA+               |
+|| ブレイク+20            | HP+250              |                        | ウッドGA+               |
 |6| Sアタックパネル                            | ファーストバリア                             | HP+200                                  | CS+風効果                                |
-|| BGCOLOR(#EEEEEE):                   | BGCOLOR(#EEEEEE):フリーズボディ             | BGCOLOR(#EEEEEE):Sパラライズステージ             | BGCOLOR(#EEEEEE):フロートシューズ             |
+||                    | フリーズボディ             | Sパラライズステージ             | フロートシューズ             |
 |7| フラッシュボディ                            | アクア+20                               | アンダーシャツ                                 | +グリーンP                                |
-|| BGCOLOR(#EEEEEE):ファイア+10            | BGCOLOR(#EEEEEE):CS+移動不可             | BGCOLOR(#EEEEEE):エレキ+10                 | BGCOLOR(#EEEEEE):チャージスプレッド            |
+|| ファイア+10            | CS+移動不可             | エレキ+10                 | チャージスプレッド            |
 |8| CSヘビードーン                            |                                      | HP+150                                  | クイックゲージ                               |
-|| BGCOLOR(#EEEEEE):HP+400             | BGCOLOR(#EEEEEE):+パラライズP             | BGCOLOR(#EEEEEE):CS+麻痺                  | BGCOLOR(#EEEEEE):HP+250               |
+|| HP+400             | +パラライズP             | CS+麻痺                  | HP+250               |
 |9| リフレクト                               | Sブラックインク                             | +ゼツエンP                                  | ウッド+20                                |
-|| BGCOLOR(#EEEEEE):ソード+10             | BGCOLOR(#EEEEEE):                    | BGCOLOR(#EEEEEE):パラライズボディ               | BGCOLOR(#EEEEEE):カワリミ                 |
+|| ソード+10             |                     | パラライズボディ               | カワリミ                 |
 |10| Sボムライザー                             | HP+250                               | CSマッドバルカン                               |                                       |
-|| BGCOLOR(#EEEEEE):Sダブルイーター           | BGCOLOR(#EEEEEE):HP+150              | BGCOLOR(#EEEEEE):エレキ+20                 | BGCOLOR(#EEEEEE):Sディバイドライン            |
+|| Sダブルイーター           | HP+150              | エレキ+20                 | Sディバイドライン            |
 |J| ファイア+20                             | グラビティボディ                             | HP+250                                  | Sクサムラステージ                             |
-|| BGCOLOR(#EEEEEE):チャージ+              | BGCOLOR(#EEEEEE):Sマヒプラス              | BGCOLOR(#EEEEEE):HP+150                 | BGCOLOR(#EEEEEE):                     |
+|| チャージ+              | Sマヒプラス              | HP+150                 |                      |
 |Q| HP+150                              | CS+混乱                                | CS+盲目                                   | Sリカバリー30                              |
-|| BGCOLOR(#EEEEEE):ノーマルGA+            | BGCOLOR(#EEEEEE):メガ+1                | BGCOLOR(#EEEEEE):                       | BGCOLOR(#EEEEEE):HP+400               |
+|| ノーマルGA+            | メガ+1                |                        | HP+400               |
 |K| チャージポイズン                            | アクアGA+                               | ソード+20                                  | HP+250                                |
-|| BGCOLOR(#EEEEEE):ファーストオーラ           | BGCOLOR(#EEEEEE):HP+250              | BGCOLOR(#EEEEEE):カードリカバリー               | BGCOLOR(#EEEEEE):CSシュリシュリケン           |
+|| ファーストオーラ           | HP+250              | カードリカバリー               | CSシュリシュリケン           |
 |A| ファイアGA+                             | +アイスP                                | エレキGA+                                  | CSムーテクノロジー                            |
-|| BGCOLOR(#EEEEEE):HP+200             | BGCOLOR(#EEEEEE):アクア+10              | BGCOLOR(#EEEEEE):HP+200                 | BGCOLOR(#EEEEEE):HP+250               |
-||                                     |                                      |                                         | BGCOLOR(#CCDDEE):流星                   |
+|| HP+200             | アクア+10              | HP+200                 | HP+250               |
+||                                     |                                      |                                         | 流星                   |
 |HP+500| ボディパック                              | マックスバスター                             | オートロックオン                                | Sインビジブル                               |
-|BGCOLOR(#EEEEEE):| BGCOLOR(#EEEEEE):                   | BGCOLOR(#EEEEEE):                    | BGCOLOR(#EEEEEE):                       | BGCOLOR(#EEEEEE):                     |
+||                    |                     |                        |                      |
 
 
 ### ハート
