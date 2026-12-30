@@ -5,6 +5,16 @@ RewriteEngine On
 RewriteBase /ryusei3/
 
 # ----------------------------------------------------
+# URL正規化: www なし・HTTPS へ 301 リダイレクト（XREA 通常 HTTPS / プロキシ両対応）
+# ----------------------------------------------------
+RewriteCond %{HTTP_HOST} ^www\.chipcom\.org$ [NC]
+RewriteRule ^(.*)$ https://chipcom.org/ryusei3/$1 [R=301,L]
+
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://chipcom.org/ryusei3/$1 [R=301,L]
+
+# ----------------------------------------------------
 # 0. 特定のクエリ文字列を恒久削除 (410 GONE) にする
 # ----------------------------------------------------
 # メニューバー (MenuBar.html)
