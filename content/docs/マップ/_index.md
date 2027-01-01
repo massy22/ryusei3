@@ -15,7 +15,7 @@ weight: 200
 ## ワールド接続図
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 580 296" role="img" aria-label="流星のロックマン3 ワールド接続マップ">
+<svg viewBox="0 0 580 296" role="group" aria-label="流星のロックマン3 ワールド接続マップ">
 <path d="M 195 47.0 C 242.5 47.0, 242.5 151.0, 290 151.0" fill="none" stroke="#94a3b8" stroke-width="1.8" />
 <path d="M 195 151.0 C 242.5 151.0, 242.5 151.0, 290 151.0" fill="none" stroke="#94a3b8" stroke-width="1.8" />
 <path d="M 195 203.0 C 242.5 203.0, 242.5 151.0, 290 151.0" fill="none" stroke="#94a3b8" stroke-width="1.8" />

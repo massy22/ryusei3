@@ -20,7 +20,7 @@ weight: 60
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 1570 576" role="img" aria-label="コスモウェーブ・ノイズウェーブ・ブラックホールサーバーのエリア接続マップ">
+<svg viewBox="0 0 1570 576" style="min-width:760px" role="group" aria-label="コスモウェーブ・ノイズウェーブ・ブラックホールサーバーのエリア接続マップ">
 <path d="M 196.0 22.0 C 212.0 22.0, 212.0 22.0, 228.0 22.0" fill="none" stroke="#94a3b8" stroke-width="1.5" />
 <path d="M 408.0 22.0 C 424.0 22.0, 424.0 22.0, 440.0 22.0" fill="none" stroke="#94a3b8" stroke-width="1.5" />
 <path d="M 196.0 187.6 C 212.0 187.6, 212.0 187.6, 228.0 187.6" fill="none" stroke="#94a3b8" stroke-width="1.5" />
@@ -214,6 +214,7 @@ weight: 60
 
 ### ニホンのコスモウェーブ1
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span></div>
+
 - 接続先: [ニホンのコスモウェーブ2](#ニホンのコスモウェーブ2)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -233,6 +234,7 @@ weight: 60
 
 ### ニホンのコスモウェーブ2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ニホンのコスモウェーブ1</span></div>
+
 - 接続元: [ニホンのコスモウェーブ1](#ニホンのコスモウェーブ1) ｜ 接続先: [オービタルベース](#オービタルベース)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -245,6 +247,7 @@ weight: 60
 
 ### オービタルベース
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ニホンのコスモウェーブ2</span></div>
+
 - 接続元: [ニホンのコスモウェーブ2](#ニホンのコスモウェーブ2)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -282,6 +285,7 @@ weight: 60
 
 ### ノイズウェーブ2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ノイズウェーブ1</span></div>
+
 - 接続元: [ノイズウェーブ1](#ノイズウェーブ1) ｜ 接続先: [ちかシェルター](#ちかシェルター)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -305,6 +309,7 @@ weight: 60
 
 ### ちかシェルター
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ノイズウェーブ2</span></div>
+
 - 接続元: [ノイズウェーブ2](#ノイズウェーブ2) ｜ 接続先: [エアダクトの電脳](#エアダクトの電脳) / [キングウォールの電脳](#キングウォールの電脳) / [くうちょうかんりシステムの電脳](#くうちょうかんりシステムの電脳) / [木ばこのノイズ](#木ばこのノイズ) / [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **入手アイテム・ミステリーウェーブ**
@@ -321,6 +326,7 @@ weight: 60
 
 ### エアダクトの電脳
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ちかシェルター</span></div>
+
 - 接続元: [ちかシェルター](#ちかシェルター)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -331,21 +337,25 @@ weight: 60
 
 ### キングウォールの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ちかシェルター</span></div>
+
 - 接続元: [ちかシェルター](#ちかシェルター)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### くうちょうかんりシステムの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ちかシェルター</span></div>
+
 - 接続元: [ちかシェルター](#ちかシェルター)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### 木ばこのノイズ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ちかシェルター</span></div>
+
 - 接続元: [ちかシェルター](#ちかシェルター)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### クリムゾンこうじょう
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ちかシェルター</span></div>
+
 - 接続元: [ちかシェルター](#ちかシェルター) ｜ 接続先: [クリムゾンタンクの電脳](#クリムゾンタンクの電脳) / [けいそくそうちの電脳](#けいそくそうちの電脳) / [クリムゾンマシンの電脳1](#クリムゾンマシンの電脳1) / [クリムゾンマシンの電脳2](#クリムゾンマシンの電脳2) / [クリムゾンマシンの電脳3](#クリムゾンマシンの電脳3) / [ディーラーアジト](#ディーラーアジト)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -356,6 +366,7 @@ weight: 60
 
 ### クリムゾンタンクの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **入手アイテム・ミステリーウェーブ**
@@ -363,6 +374,7 @@ weight: 60
 
 ### けいそくそうちの電脳
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -370,11 +382,13 @@ weight: 60
 
 ### クリムゾンマシンの電脳1
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### クリムゾンマシンの電脳2
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **入手アイテム・ミステリーウェーブ**
@@ -382,6 +396,7 @@ weight: 60
 
 ### クリムゾンマシンの電脳3
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **入手アイテム・ミステリーウェーブ**
@@ -389,6 +404,7 @@ weight: 60
 
 ### ディーラーアジト
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: クリムゾンこうじょう</span></div>
+
 - 接続元: [クリムゾンこうじょう](#クリムゾンこうじょう)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -400,6 +416,7 @@ weight: 60
 
 ### ノイズウェーブ3
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span></div>
+
 - 他地域へ: [メテオサーバー1〜3（WAXAニホンしぶ）](../WAXAニホンしぶ/)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -418,6 +435,7 @@ weight: 60
 
 ### ノイズウェーブ4
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span></div>
+
 - 接続先: [ノイズウェーブ5](#ノイズウェーブ5) / [ノイズウェーブ6](#ノイズウェーブ6)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -435,6 +453,7 @@ weight: 60
 
 ### ノイズウェーブ5
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ノイズウェーブ4</span></div>
+
 - 接続元: [ノイズウェーブ4](#ノイズウェーブ4) ｜ 接続先: [そとうちゅうのコスモウェーブ1](#そとうちゅうのコスモウェーブ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -460,6 +479,7 @@ weight: 60
 
 ### そとうちゅうのコスモウェーブ1
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ノイズウェーブ5</span></div>
+
 - 接続元: [ノイズウェーブ5](#ノイズウェーブ5) ｜ 接続先: [そとうちゅうのコスモウェーブ2](#そとうちゅうのコスモウェーブ2)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -481,6 +501,7 @@ weight: 60
 
 ### そとうちゅうのコスモウェーブ2
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: そとうちゅうのコスモウェーブ1</span></div>
+
 - 接続元: [そとうちゅうのコスモウェーブ1](#そとうちゅうのコスモウェーブ1)
 
 **入手アイテム・ミステリーウェーブ**
@@ -498,6 +519,7 @@ weight: 60
 
 ### ノイズウェーブ6
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ノイズウェーブ4</span></div>
+
 - 接続元: [ノイズウェーブ4](#ノイズウェーブ4) ｜ 接続先: [FM星のコスモウェーブ1](#fm星のコスモウェーブ1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -519,6 +541,7 @@ weight: 60
 
 ### FM星のコスモウェーブ1
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: ノイズウェーブ6</span></div>
+
 - 接続元: [ノイズウェーブ6](#ノイズウェーブ6) ｜ 接続先: [FM星のコスモウェーブ2](#fm星のコスモウェーブ2)
 
 **入手アイテム・ミステリーウェーブ**
@@ -533,6 +556,7 @@ weight: 60
 
 ### FM星のコスモウェーブ2
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: FM星のコスモウェーブ1</span></div>
+
 - 接続元: [FM星のコスモウェーブ1](#fm星のコスモウェーブ1) ｜ 接続先: [FM星のコスモウェーブ3](#fm星のコスモウェーブ3)
 
 **入手アイテム・ミステリーウェーブ**
@@ -548,6 +572,7 @@ weight: 60
 
 ### FM星のコスモウェーブ3
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: FM星のコスモウェーブ2</span></div>
+
 - 接続元: [FM星のコスモウェーブ2](#fm星のコスモウェーブ2) ｜ 接続先: [ブラックホールサーバー1](#ブラックホールサーバー1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -566,6 +591,7 @@ weight: 60
 
 ### ブラックホールサーバー1
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: FM星のコスモウェーブ3</span></div>
+
 - 接続元: [FM星のコスモウェーブ3](#fm星のコスモウェーブ3) ｜ 接続先: [ブラックホールサーバー2](#ブラックホールサーバー2)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -592,6 +618,7 @@ weight: 60
 
 ### ブラックホールサーバー2
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: ブラックホールサーバー1</span></div>
+
 - 接続元: [ブラックホールサーバー1](#ブラックホールサーバー1)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）

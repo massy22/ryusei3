@@ -20,7 +20,7 @@ weight: 50
 各エリア名をクリックすると、このページ内の詳細セクションへ移動します。
 
 <div class="sf-map-wrap">
-<svg viewBox="0 0 761 358" role="img" aria-label="WAXAニホンしぶのエリア接続マップ">
+<svg viewBox="0 0 761 358" style="min-width:760px" role="group" aria-label="WAXAニホンしぶのエリア接続マップ">
 <path d="M 141.0 220.0 C 157.0 220.0, 157.0 130.0, 173.0 130.0" fill="none" stroke="#94a3b8" stroke-width="1.5" />
 <path d="M 333.0 130.0 C 349.0 130.0, 349.0 58.0, 365.0 58.0" fill="none" stroke="#94a3b8" stroke-width="1.5" />
 <path d="M 512.0 58.0 C 528.0 58.0, 528.0 22.0, 544.0 22.0" fill="none" stroke="#94a3b8" stroke-width="1.5" />
@@ -126,6 +126,7 @@ weight: 50
 
 ### サテラポリスほんぶ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: WAXAニホンしぶ</span></div>
+
 - 接続元: [WAXAニホンしぶ](#waxaニホンしぶ) ｜ 接続先: [しれいしつ](#しれいしつ) / [あんないばんの電脳](#あんないばんの電脳) / [デスクの電脳](#デスクの電脳) / [せかいちずのノイズ](#せかいちずのノイズ)
 
 **入手アイテム・ミステリーウェーブ**
@@ -145,6 +146,7 @@ weight: 50
 
 ### しれいしつ
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: サテラポリスほんぶ</span></div>
+
 - 接続元: [サテラポリスほんぶ](#サテラポリスほんぶ) ｜ 接続先: [かんりモニターの電脳](#かんりモニターの電脳) / [メインコンピューターの電脳](#メインコンピューターの電脳) / [サボテンのノイズ](#サボテンのノイズ)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -165,6 +167,7 @@ weight: 50
 
 ### かんりモニターの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: しれいしつ</span></div>
+
 - 接続元: [しれいしつ](#しれいしつ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -179,6 +182,7 @@ weight: 50
 
 ### メインコンピューターの電脳
 <div class="sf-area-badges"><span class="sf-area-badge sf-area-badge--boss">ボス出現</span><span class="sf-area-badge">接続元: しれいしつ</span></div>
+
 - 接続元: [しれいしつ](#しれいしつ)
 
 **出現ボス**（詳細は [ボスキャラ一覧](docs/ボスキャラ)）
@@ -192,11 +196,13 @@ weight: 50
 
 ### サボテンのノイズ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: しれいしつ</span></div>
+
 - 接続元: [しれいしつ](#しれいしつ)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### あんないばんの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: サテラポリスほんぶ</span></div>
+
 - 接続元: [サテラポリスほんぶ](#サテラポリスほんぶ)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -207,26 +213,31 @@ weight: 50
 
 ### デスクの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: サテラポリスほんぶ</span></div>
+
 - 接続元: [サテラポリスほんぶ](#サテラポリスほんぶ)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### せかいちずのノイズ
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: サテラポリスほんぶ</span></div>
+
 - 接続元: [サテラポリスほんぶ](#サテラポリスほんぶ)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### 小がたアンテナの電脳
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: WAXAニホンしぶ</span></div>
+
 - 接続元: [WAXAニホンしぶ](#waxaニホンしぶ)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### デンパくんスクエア
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: WAXAニホンしぶ</span></div>
+
 - 接続元: [WAXAニホンしぶ](#waxaニホンしぶ)
 - ※現時点では接続情報のみ掲載しています（出現ウイルス・ミステリーウェーブ等の情報提供はページ下部フォームから歓迎しています）。
 
 ### メテオサーバー1
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: WAXAニホンしぶ</span></div>
+
 - 接続元: [WAXAニホンしぶ](#waxaニホンしぶ) ｜ 接続先: [メテオサーバー2](#メテオサーバー2)
 
 **出現ウイルス**（詳細は [ウイルス一覧](docs/ウイルス)）
@@ -243,6 +254,7 @@ weight: 50
 
 ### メテオサーバー2
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: メテオサーバー1</span></div>
+
 - 接続元: [メテオサーバー1](#メテオサーバー1) ｜ 接続先: [メテオサーバー3](#メテオサーバー3)
 
 **入手アイテム・ミステリーウェーブ**
@@ -260,6 +272,7 @@ weight: 50
 
 ### メテオサーバー3
 <div class="sf-area-badges"><span class="sf-area-badge">接続元: メテオサーバー2</span></div>
+
 - 接続元: [メテオサーバー2](#メテオサーバー2)
 
 **入手アイテム・ミステリーウェーブ**
