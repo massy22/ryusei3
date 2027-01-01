@@ -1,24 +1,77 @@
 {{- if and (or .IsSection .IsPage) (not .IsHome) }}
 {{- $current := .RelPermalink -}}
+{{- $fp := "" -}}
+{{- with .File -}}
+  {{- $fp = replace .Path "\\" "/" -}}
+{{- end -}}
+
 {{- $items := slice
-  (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第7話（クリムゾン・ドラゴン戦）までの攻略チャート")
+  (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第7話・クリア後（シリウス戦）までの攻略チャート")
+  (dict "path" "/docs/マップ" "desc" "全6地域のエリア別出現ボス・ウイルス・アイテム・依頼の逆引きまとめ")
   (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・ホワイトカードの入手先一覧")
   (dict "path" "/docs/ノイズチェンジ" "desc" "全ノイズの性能・マージノイズ・ファイナライズ解説")
   (dict "path" "/docs/ノイズ改造ギア" "desc" "ノイズドカード・レゾンカード・ホワイトカード一覧")
   (dict "path" "/docs/ウイルス" "desc" "全ウイルスの出現エリア・入手カード一覧")
   (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・V3/R/SP攻略データ")
 -}}
+
+{{- if findRE "^docs/(ストーリー攻略|マップ|FAQ|流星のロックマン3概要|バージョンの選び方|小技)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/マップ" "desc" "全6地域のエリア別出現ボス・ウイルス・アイテム・依頼の逆引きまとめ")
+    (dict "path" "/docs/ストーリー攻略" "desc" "第1話〜第7話・クリア後（シリウス戦）までの攻略チャート")
+    (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・V3/R/SP攻略データ")
+    (dict "path" "/docs/FAQ-よくある質問" "desc" "攻略で詰まりやすいポイントやクリア後要素のFAQ")
+    (dict "path" "/docs/ノイズチェンジ" "desc" "全ノイズの性能・マージノイズ・ファイナライズ解説")
+    (dict "path" "/docs/バージョンの選び方" "desc" "ブラックエース・レッドジョーカーの違いと選び方")
+    (dict "path" "/docs/HPメモリ" "desc" "各エリア・ショップで回収できるHPメモリ一覧")
+  -}}
+{{- else if findRE "^docs/(ライブラリ|ウイルス|ショップ|あんごうコード|ノイズ改造ギア|ギャラクシーアドバンス|ボスキャラ)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・ホワイトカードの入手先一覧")
+    (dict "path" "/docs/ウイルス" "desc" "全ウイルスの出現エリア・入手カード一覧")
+    (dict "path" "/docs/ノイズ改造ギア" "desc" "ノイズドカード・レゾンカード・ホワイトカード一覧")
+    (dict "path" "/docs/ギャラクシーアドバンス" "desc" "全ギャラクシーアドバンス（GA）の組み合わせ一覧")
+    (dict "path" "/docs/ボスキャラ" "desc" "全ボスの出現場所・V3/R/SP攻略データ")
+    (dict "path" "/docs/あんごうコード" "desc" "暗号コード一覧と報酬アイテム・カードまとめ")
+    (dict "path" "/docs/ショップ" "desc" "各エリアのショップ・販売カード・HPメモリ一覧")
+  -}}
+{{- else if findRE "^docs/(HPメモリ|ウォーロックの武器|アビリティ|サブイベント|サテライトサーバー)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/サブイベント" "desc" "各地のヘルプ（依頼）・サブイベントの解決法と報酬")
+    (dict "path" "/docs/アビリティ" "desc" "アビリティウェーブの効果・入手先・必要リンクパワー")
+    (dict "path" "/docs/HPメモリ" "desc" "各エリア・ショップで回収できるHPメモリ一覧")
+    (dict "path" "/docs/ウォーロックの武器" "desc" "各武器の性能比較と入手場所一覧")
+    (dict "path" "/docs/サテライトサーバー" "desc" "サテライトサーバーの仕様・フォルダ構成まとめ")
+    (dict "path" "/docs/マップ" "desc" "全6地域のエリア別アイテム・依頼逆引きマップ")
+    (dict "path" "/docs/ノイズチェンジ" "desc" "全ノイズの性能・マージノイズ・ファイナライズ解説")
+  -}}
+{{- else if findRE "^docs/(対戦情報まとめ|ノイズチェンジ|ファイナライズ対策)" $fp -}}
+  {{- $items = slice
+    (dict "path" "/docs/対戦情報まとめ" "desc" "対人戦・フォルダ構築・ノイズ戦術まとめ")
+    (dict "path" "/docs/ノイズチェンジ" "desc" "全ノイズの性能・マージノイズ・ファイナライズ解説")
+    (dict "path" "/docs/ノイズ改造ギア" "desc" "ノイズドカード・レゾンカード・ホワイトカード一覧")
+    (dict "path" "/docs/ファイナライズ対策" "desc" "ブラックエース／レッドジョーカーのファイナライズ対策")
+    (dict "path" "/docs/アビリティ" "desc" "対戦向けアビリティウェーブの効果とリンクパワー")
+    (dict "path" "/docs/ギャラクシーアドバンス" "desc" "全ギャラクシーアドバンス（GA）の組み合わせ一覧")
+    (dict "path" "/docs/ライブラリ" "desc" "スタンダード・メガ・ギガ・ホワイトカードの入手先一覧")
+  -}}
+{{- end -}}
+
 <nav class="related-nav" aria-label="あわせて読みたい">
   <h2 class="related-nav__heading">あわせて読みたい攻略ページ</h2>
   <div class="related-nav__grid">
+    {{- $shown := 0 -}}
     {{- range $items }}
-      {{- $desc := .desc -}}
-      {{- with $.Site.GetPage .path }}
-        {{- if ne .RelPermalink $current }}
-        <a class="related-nav__card" href="{{ .RelPermalink }}">
-          <span class="related-nav__title">{{ .Title }}</span>
-          <span class="related-nav__desc">{{ $desc }}</span>
-        </a>
+      {{- if lt $shown 6 }}
+        {{- $desc := .desc -}}
+        {{- with $.Site.GetPage .path }}
+          {{- if ne .RelPermalink $current }}
+            {{- $shown = add $shown 1 -}}
+            <a class="related-nav__card" href="{{ .RelPermalink }}">
+              <span class="related-nav__title">{{ .Title }}</span>
+              <span class="related-nav__desc">{{ $desc }}</span>
+            </a>
+          {{- end }}
         {{- end }}
       {{- end }}
     {{- end }}
